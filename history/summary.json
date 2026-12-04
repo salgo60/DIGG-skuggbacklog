@@ -244,7 +244,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "96.88%",
-    "uptimeYear": "97.50%",
+    "uptimeYear": "97.51%",
     "time": 299,
     "timeDay": 575,
     "timeWeek": 492,
@@ -271,17 +271,17 @@
     "slug": "riksarkivet-nad-se-ula-12231",
     "status": "up",
     "uptime": "99.07%",
-    "uptimeDay": "99.20%",
-    "uptimeWeek": "90.94%",
-    "uptimeMonth": "96.00%",
-    "uptimeYear": "96.69%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "91.52%",
+    "uptimeMonth": "96.02%",
+    "uptimeYear": "96.68%",
     "time": 1746,
     "timeDay": 1172,
     "timeWeek": 1160,
     "timeMonth": 1876,
     "timeYear": 1480,
     "dailyMinutesDown": {
-      "2026-04-22": 74,
+      "2026-04-22": 156,
       "2026-04-23": 6,
       "2026-04-25": 47,
       "2026-04-26": 39,
@@ -355,8 +355,7 @@
       "2026-10-28": 319,
       "2026-11-27": 1209,
       "2026-12-03": 198,
-      "2026-12-02": 334,
-      "2026-12-04": 12
+      "2026-12-02": 334
     }
   },
   {
@@ -366,9 +365,9 @@
     "slug": "riksarkivet-forskarsalen",
     "status": "up",
     "uptime": "99.04%",
-    "uptimeDay": "99.53%",
-    "uptimeWeek": "91.04%",
-    "uptimeMonth": "96.02%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "91.57%",
+    "uptimeMonth": "96.04%",
     "uptimeYear": "96.58%",
     "time": 1129,
     "timeDay": 975,
@@ -376,6 +375,7 @@
     "timeMonth": 929,
     "timeYear": 1207,
     "dailyMinutesDown": {
+      "2026-04-20": 43,
       "2026-04-21": 140,
       "2026-04-22": 154,
       "2026-04-23": 6,
@@ -447,8 +447,7 @@
       "2026-10-28": 314,
       "2026-11-27": 1209,
       "2026-12-03": 198,
-      "2026-12-02": 330,
-      "2026-12-04": 7
+      "2026-12-02": 330
     }
   },
   {
@@ -458,17 +457,17 @@
     "slug": "riksarkivet-kyrkbok-c0005418",
     "status": "up",
     "uptime": "98.45%",
-    "uptimeDay": "99.87%",
-    "uptimeWeek": "91.13%",
-    "uptimeMonth": "96.04%",
-    "uptimeYear": "94.51%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "91.61%",
+    "uptimeMonth": "96.05%",
+    "uptimeYear": "94.50%",
     "time": 820,
     "timeDay": 599,
     "timeWeek": 592,
     "timeMonth": 617,
     "timeYear": 873,
     "dailyMinutesDown": {
-      "2026-04-20": 84,
+      "2026-04-20": 179,
       "2026-04-21": 139,
       "2026-04-22": 153,
       "2026-04-23": 6,
@@ -546,8 +545,7 @@
       "2026-10-28": 309,
       "2026-11-27": 1209,
       "2026-12-03": 198,
-      "2026-12-02": 325,
-      "2026-12-04": 2
+      "2026-12-02": 325
     }
   },
   {
@@ -555,13 +553,13 @@
     "url": "https://www.scb.se/dokumentation/klassifikationer-och-standarder/svensk-utbildningsnomenklatur-sun/",
     "icon": "https://icons.duckduckgo.com/ip3/www.scb.se.ico",
     "slug": "scb-svensk-utbildningsnomenklatur-sun",
-    "status": "up",
+    "status": "down",
     "uptime": "99.70%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.64%",
-    "time": 1759,
+    "time": 1761,
     "timeDay": 1734,
     "timeWeek": 1469,
     "timeMonth": 1415,
@@ -593,7 +591,8 @@
       "2026-08-19": 32,
       "2026-08-22": 22,
       "2026-09-14": 321,
-      "2026-10-24": 64
+      "2026-10-24": 64,
+      "2026-12-04": 1
     }
   },
   {
@@ -954,7 +953,7 @@
       "2026-10-21": 1440,
       "2026-10-20": 1440,
       "2026-10-19": 1440,
-      "2026-12-04": 905,
+      "2026-12-04": 952,
       "2026-12-03": 1440,
       "2026-12-02": 1440,
       "2026-12-01": 1440,
