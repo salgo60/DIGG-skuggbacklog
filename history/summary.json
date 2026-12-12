@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.digitaliseringsmyndigheten.se.ico",
     "slug": "digitaliseringsmyndigheten-webbplats",
     "status": "up",
-    "uptime": "98.57%",
-    "uptimeDay": "96.64%",
-    "uptimeWeek": "98.57%",
-    "uptimeMonth": "98.57%",
-    "uptimeYear": "98.57%",
+    "uptime": "98.59%",
+    "uptimeDay": "97.52%",
+    "uptimeWeek": "98.59%",
+    "uptimeMonth": "98.59%",
+    "uptimeYear": "98.59%",
     "time": 1663,
     "timeDay": 1788,
     "timeWeek": 1663,
@@ -78,18 +78,20 @@
     "url": "https://community.dataportal.se/",
     "icon": "https://icons.duckduckgo.com/ip3/community.dataportal.se.ico",
     "slug": "digg-forum",
-    "status": "up",
+    "status": "down",
     "uptime": "99.65%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "98.94%",
+    "uptimeWeek": "99.85%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "100.00%",
     "time": 1181,
     "timeDay": 747,
     "timeWeek": 913,
     "timeMonth": 925,
     "timeYear": 1016,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-12": 15
+    }
   },
   {
     "name": "DIGG webbriktlinjer",
@@ -287,10 +289,10 @@
     "url": "https://sok.riksarkivet.se/?postid=ArkisRef%20SE/ULA/12231",
     "icon": "https://icons.duckduckgo.com/ip3/sok.riksarkivet.se.ico",
     "slug": "riksarkivet-nad-se-ula-12231",
-    "status": "up",
+    "status": "down",
     "uptime": "99.08%",
-    "uptimeDay": "99.19%",
-    "uptimeWeek": "99.71%",
+    "uptimeDay": "99.27%",
+    "uptimeWeek": "99.72%",
     "uptimeMonth": "95.96%",
     "uptimeYear": "96.70%",
     "time": 1732,
@@ -375,7 +377,7 @@
       "2026-12-03": 198,
       "2026-12-02": 334,
       "2026-12-07": 18,
-      "2026-12-12": 12
+      "2026-12-12": 11
     }
   },
   {
@@ -383,10 +385,10 @@
     "url": "https://sok.riksarkivet.se/digitala-forskarsalen",
     "icon": "https://icons.duckduckgo.com/ip3/sok.riksarkivet.se.ico",
     "slug": "riksarkivet-forskarsalen",
-    "status": "up",
+    "status": "down",
     "uptime": "99.05%",
-    "uptimeDay": "99.52%",
-    "uptimeWeek": "99.93%",
+    "uptimeDay": "99.60%",
+    "uptimeWeek": "99.94%",
     "uptimeMonth": "96.02%",
     "uptimeYear": "96.58%",
     "time": 1144,
@@ -467,7 +469,7 @@
       "2026-11-27": 1209,
       "2026-12-03": 198,
       "2026-12-02": 330,
-      "2026-12-12": 7
+      "2026-12-12": 6
     }
   },
   {
@@ -475,10 +477,10 @@
     "url": "https://sok.riksarkivet.se/bildvisning/C0005418",
     "icon": "https://icons.duckduckgo.com/ip3/sok.riksarkivet.se.ico",
     "slug": "riksarkivet-kyrkbok-c0005418",
-    "status": "up",
+    "status": "down",
     "uptime": "98.46%",
-    "uptimeDay": "99.85%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "99.94%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "96.04%",
     "uptimeYear": "94.51%",
     "time": 830,
@@ -566,7 +568,7 @@
       "2026-11-27": 1209,
       "2026-12-03": 198,
       "2026-12-02": 325,
-      "2026-12-12": 2
+      "2026-12-12": 1
     }
   },
   {
@@ -962,7 +964,7 @@
       "2026-10-21": 1440,
       "2026-10-20": 1440,
       "2026-10-19": 1440,
-      "2026-12-12": 1097,
+      "2026-12-12": 1154,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
