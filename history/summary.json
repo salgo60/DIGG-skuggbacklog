@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.digitaliseringsmyndigheten.se.ico",
     "slug": "digitaliseringsmyndigheten-webbplats",
     "status": "up",
-    "uptime": "96.81%",
+    "uptime": "96.82%",
     "uptimeDay": "96.72%",
-    "uptimeWeek": "96.81%",
-    "uptimeMonth": "96.81%",
-    "uptimeYear": "96.81%",
+    "uptimeWeek": "96.82%",
+    "uptimeMonth": "96.82%",
+    "uptimeYear": "96.82%",
     "time": 1581,
     "timeDay": 1348,
     "timeWeek": 1581,
@@ -87,9 +87,9 @@
     "url": "https://community.dataportal.se/",
     "icon": "https://icons.duckduckgo.com/ip3/community.dataportal.se.ico",
     "slug": "digg-forum",
-    "status": "up",
+    "status": "down",
     "uptime": "99.65%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.96%",
     "uptimeWeek": "99.68%",
     "uptimeMonth": "99.93%",
     "uptimeYear": "99.99%",
@@ -100,7 +100,8 @@
     "timeYear": 1014,
     "dailyMinutesDown": {
       "2026-12-12": 16,
-      "2026-12-13": 16
+      "2026-12-13": 16,
+      "2026-12-15": 1
     }
   },
   {
@@ -305,18 +306,18 @@
     "slug": "riksarkivet-nad-se-ula-12231",
     "status": "up",
     "uptime": "99.08%",
-    "uptimeDay": "99.18%",
-    "uptimeWeek": "99.88%",
-    "uptimeMonth": "95.96%",
-    "uptimeYear": "96.70%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "95.98%",
+    "uptimeYear": "96.69%",
     "time": 1690,
     "timeDay": 1327,
     "timeWeek": 1307,
     "timeMonth": 1698,
     "timeYear": 1455,
     "dailyMinutesDown": {
+      "2026-04-22": 74,
       "2026-04-23": 6,
-      "2026-04-22": 17,
       "2026-04-25": 47,
       "2026-04-26": 39,
       "2026-04-30": 567,
@@ -390,8 +391,7 @@
       "2026-11-27": 1209,
       "2026-12-03": 198,
       "2026-12-02": 334,
-      "2026-12-07": 18,
-      "2026-12-15": 12
+      "2026-12-07": 18
     }
   },
   {
@@ -401,9 +401,9 @@
     "slug": "riksarkivet-forskarsalen",
     "status": "up",
     "uptime": "99.05%",
-    "uptimeDay": "99.51%",
-    "uptimeWeek": "99.93%",
-    "uptimeMonth": "96.02%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "96.04%",
     "uptimeYear": "96.58%",
     "time": 1161,
     "timeDay": 956,
@@ -411,6 +411,7 @@
     "timeMonth": 943,
     "timeYear": 1219,
     "dailyMinutesDown": {
+      "2026-04-20": 43,
       "2026-04-21": 140,
       "2026-04-22": 154,
       "2026-04-23": 6,
@@ -482,8 +483,7 @@
       "2026-10-28": 314,
       "2026-11-27": 1209,
       "2026-12-03": 198,
-      "2026-12-02": 330,
-      "2026-12-15": 7
+      "2026-12-02": 330
     }
   },
   {
@@ -492,18 +492,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/sok.riksarkivet.se.ico",
     "slug": "riksarkivet-kyrkbok-c0005418",
     "status": "up",
-    "uptime": "98.47%",
-    "uptimeDay": "99.85%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "96.04%",
-    "uptimeYear": "94.51%",
+    "uptime": "98.46%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "96.05%",
+    "uptimeYear": "94.50%",
     "time": 839,
     "timeDay": 716,
     "timeWeek": 650,
     "timeMonth": 631,
     "timeYear": 877,
     "dailyMinutesDown": {
-      "2026-04-20": 84,
+      "2026-04-20": 179,
       "2026-04-21": 139,
       "2026-04-22": 153,
       "2026-04-23": 6,
@@ -581,8 +581,7 @@
       "2026-10-28": 309,
       "2026-11-27": 1209,
       "2026-12-03": 198,
-      "2026-12-02": 325,
-      "2026-12-15": 2
+      "2026-12-02": 325
     }
   },
   {
@@ -975,7 +974,7 @@
       "2026-10-21": 1440,
       "2026-10-20": 1440,
       "2026-10-19": 1440,
-      "2026-12-15": 618,
+      "2026-12-15": 658,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
